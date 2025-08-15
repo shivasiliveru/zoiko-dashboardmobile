@@ -1,123 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zoiko-Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Business Selector | Find Your eSIM Solution</title>
+  <meta name="description" content="Select your business type to discover the best eSIM plans for your needs">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- header -->
-     <div class="header">
-        <div class="logo">
-            <img src="logo.png" alt="logo" style="width: 121px; height: 45px;">
-        </div>
-        <div class="icons">
-            <div class="search">
-                <img src="search.png" alt="search" style="width: 27.69px; height: 27.69px;">
-            </div>
-            <div class="menu">
-                <img src="menu.png" alt="menu" style="width: 41px; height: 41px;">
-            </div>
-        </div>
-     </div>
+  <div class="container">
+    <!-- Main Card -->
+    <div class="card" id="openModalBtn" role="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Open business selector">
+      <div class="card-icon">
+        <img src="file.png" alt="file" style="width: 35px; height: 35px;">
+      </div>
+      <div class="card-content">
+        <h3>For Businesses</h3>
+        <p>Retailers & Distributors, Travel Agencies & Tour Operators, Insurance & Loyalty Programs, Airlines & OTAs.</p>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </div>
 
-     <!-- main -->
-    <div class="main">
-
-        <div class="manage">
-              <p>Manage Account</p>
+    <!-- Modal -->
+    <div class="modal" id="popupModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+        <div class="modal-header">
+          <h2 id="modalTitle">Select Your Business to Discover the Best eSIM Plans</h2>
         </div>
-        <div class="name">
-            <p>Hello John, Welcome!</p>
-        </div>
-
         <hr>
-
-        <div class="mainImg">
-            <img src="main.png" alt="main image" style="width: 100%; height: 100%;">
-        </div>
-
-        <div class="buy">
-            <p>You haven’t bought a plan yet! </p>
-        </div>
-
-        <div class="buytext">
-            <p>Purchase a plan to unlock full details <br>
-and check usage.</p>
-        </div>
-
-        <div class="buyButton">
-            <a href="#">Buy plan</a>
-        </div>
-
-        <div class="sidebar">
-        <a class="menu-item">
-          <img src="dashboard.png" alt="" />
-          <span>Dashboards</span>
-           <div class="arrow">&#129106</div>
-        </a>
-        <a class="menu-item">
-          <img src="bills.png" alt="" />
-          <span>My Orders</span>
-           <div class="arrow">&#129106</div>
-        </a>
-        <a class="menu-item">
-          <img src="topup.png" alt="" />
-          <span>Top-Up</span>
-           <div class="arrow">&#129106</div>
-        </a>
-        <a class="menu-item">
-          <img src="account.png" alt="" />
-          <span>Account Setting</span>
-           <div class="arrow">&#129106</div>
-        </a>
-        <a class="menu-item">
-          <img src="address.png" alt="" />
-          <span>Saved Addresses</span>
-          <div class="arrow">&#129106</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- footer -->
-  <footer class="footer">
-    <div class="footer-logo-section">
-      <img src="logo.png" alt="Zoiko Logo" class="footer-logo" />
-      <p class="footer-description">
-        Zoiko Orbit™ delivers seamless global eSIM connectivity for travelers and businesses, empowering them to stay connected anywhere.
-      </p>
-    </div>
-
-    <div class="footer-links">
-      <a href="#">Explore <span>&#x276F;</span></a>
-      <a href="#">Support & Help <span>&#x276F;</span></a>
-      <a href="#">Legal & Privacy <span>&#x276F;</span></a>
-      <a href="#">For Business <span>&#x276F;</span></a>
-      <a href="#">Corporate & Responsibility <span>&#x276F;</span></a>
-      <a href="#">Contact us <span>&#x276F;</span></a>
-      <a href="#">Contact with us <span><img src="arrow.png" alt="arrow" style="width: 15.75px; height: 15.75px;"></span></a>
-      <div class="social-section">
-  
-        <div class="social-icons">
-          <a href="#"><img src="twitter.png" alt="twitter" style="width: 32.19px; height: 33.11px;"></i></a>
-          <a href="#"><img src="linkedin.png" alt="linkedin" style="width: 33.11px; height: 33.11px;"></a>
-          <a href="#"><img src="instagram.png" alt="instagram" style="width: 38.63px; height: 38.63px;"></a>
-          <a href="#"><img src="facebook.png" alt="facebook" style="width: 32.19px; height: 32.19px;"></a>
+        
+        <div class="modal-options-container">
+          <div class="modal-option" >
+            <div class="modal-img"><img src="dark_gray_icon_3A3A3A.png" alt="Retailers & Dealers" style="width: 45px ; height: 45px;"> </div>
+            <div class="modal-text"><p>Retailers & Dealers</p> </div>
+            <span aria-hidden="true">→</span>
+          </div>
+          <div class="modal-option" >
+            <div class="modal-img"><img src="travel.png" alt="Travel Agencies & OTAs" style="width: 52px;height: 52px;"></div> 
+            <div class="modal-text"><p>Travel Agencies & OTAs</p> </div>
+            <span aria-hidden="true">→</span>
+          </div>
+          <div class="modal-option" >
+            <div class="modal-img"><img src="insurance.png" alt="Travel Insurance Providers" style="width: 34px; height: 34px;"> </div>
+            <div class="modal-text"><p>Travel Insurance Providers</p> </div>
+            <span aria-hidden="true">→</span>
+          </div>
+          <div class="modal-option" >
+            <div class="modal-img"><img src="airlines.png" alt="Airlines & Loyalty Programs" style="width: 55.46px; height: 29.67px;"> </div>
+            <div class="modal-text"><p>Airlines & Loyalty Programs</p> </div>
+            <span aria-hidden="true">→</span>
+          </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <div class="footer-map">
-      <img src="map.png" alt="World Map" />
-    </div>
-    <hr>
-    <p class="footer-note">
-      ©2025 Zoiko Orbit. Zoiko Orbit is a subsidiary of Zoiko Communications Group Inc. Headquartered at 1401 21st Street, Ste R Sacramento, CA 95811. All rights reserved.
-    </p>
-  </footer>
-    
+<script src="script.js"></script>
 </body>
 </html>
